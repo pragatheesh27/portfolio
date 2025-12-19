@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pragatheesh D. | Portfolio</title>
+  <link rel="stylesheet" href="home.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+  <nav class="navbar">
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <h1>Hello, I'm <span class="highlight">Pragatheesh D.</span></h1>
+    <p>A passionate <strong>Full-Stack Web Developer</strong></p>
+    <a href="Resume.pdf" download class="btn">📄 Download Resume</a>
+  </section>
+
+  <!-- About Me -->
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <div class="about-image">
+        <img src="images/profile.jpg" alt="Profile Picture" class="profile-pic">
+      </div>
+      <div class="about-text">
+        <p>
+          Hello! I'm <strong>Pragatheesh D.</strong>, a passionate and creative full-stack developer from Chennai.
+          I'm currently pursuing my Bachelor's degree in Computer Science Engineering at S.A. Engineering College.
+        </p>
+        <p>
+          I have hands-on experience in building responsive and interactive web applications using HTML, CSS,
+          JavaScript, React, and backend technologies like Node.js and MongoDB.
+          I'm also exploring Cloud Technologies to enhance my skillset.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="skill-cards">
+      <div class="skill-card html">
+        <i class="fa-brands fa-html5"></i>
+        <div>HTML5</div>
+      </div>
+      <div class="skill-card css">
+        <i class="fa-brands fa-css3-alt"></i>
+        <div>CSS3</div>
+      </div>
+      <div class="skill-card js">
+        <i class="fa-brands fa-js"></i>
+        <div>JavaScript</div>
+      </div>
+      <div class="skill-card react">
+        <i class="fa-brands fa-react"></i>
+        <div>React</div>
+      </div>
+      <div class="skill-card java">
+        <i class="fa-brands fa-java"></i>
+        <div>Java</div>
+      </div>
+      <div class="skill-card sql">
+        <i class="fa-solid fa-database"></i>
+        <div>SQL</div>
+</div>
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-cards">
+      <!-- Project 1: Student Database Management System -->
+      <div class="project-card">
+        <h3>Student Database Management System</h3>
+        <p>Built a student database management system with CRUD operations using MongoDB and Flask, enabling efficient
+          management of student data.</p>
+        <a href="https://github.com/pragatheesh27/Student_database" class="btn" target="_blank"
+          onclick="this.style.backgroundColor='#e74c3c'">View Project on GitHub</a>
+      </div>
+
+      <!-- Project 2: Food Ordering Website -->
+      <div class="project-card">
+        <h3>Food Ordering Website</h3>
+        <p>Built a responsive food ordering website with attractive UI, categories, and order forms using HTML, CSS, and
+          JavaScript.</p>
+        <a href="https://praga2735.neocities.org/Hotel/sample" class="btn" target="_blank"
+          onclick="this.style.backgroundColor='#e74c3c'">View Project on Neocities</a>
+      </div>
+
+      <!-- Project 3: Sample Webpage -->
+      <div class="project-card">
+        <h3>Sample Webpage using HTML & CSS</h3>
+        <p>Created a sample webpage to demonstrate the basics of HTML and CSS for practice and portfolio building.</p>
+        <a href="https://github.com/pragatheesh27/samplewebpage" class="btn" target="_blank"
+          onclick="this.style.backgroundColor='#e74c3c'">View Project on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services">
+    <h2>What I Offer</h2>
+    <div class="service-cards">
+      <div class="service-card">
+        <i class="fa-solid fa-code"></i>
+        <h3>Frontend Development</h3>
+        <p>Building responsive and dynamic websites using modern web technologies like HTML, CSS, JavaScript, and
+          React.js.</p>
+      </div>
+      <div class="service-card">
+        <i class="fa-solid fa-laptop-code"></i>
+        <h3>Landing Page Creation</h3>
+        <p>Designing beautiful and conversion-focused landing pages with a smooth user experience and fast loading
+          times.</p>
+      </div>
+      <div class="service-card">
+        <i class="fa-solid fa-redo"></i>
+        <h3>Website Redesign</h3>
+        <p>Refreshing and modernizing your website with a new design, optimized performance, and improved UI/UX.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="tel" placeholder="Your Phone Number" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="social-links">
+      <a href="https://github.com/pragatheesh27" target="_blank">
+        <i class="fa-brands fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/pragatheesh-d-32980a25a/" target="_blank">
+        <i class="fa-brands fa-linkedin"></i>
+      </a>
+    </div>
+    <p>© 2025 Pragatheesh D. — All Rights Reserved.</p>
+  </footer>
+  <script>
+    
+    document.addEventListener("DOMContentLoaded", function() {
+      const form = document.getElementById("contact-form");
+  
+      form.addEventListener("submit", function(event) {
+        event.preventDefault(); 
+        alert("✅ Successfully sent your message!");
+  
+       
+        form.reset();
+      });
+    });
+  </script>
+  
+</body>
+
+</html>
